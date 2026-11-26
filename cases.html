@@ -24,6 +24,7 @@
 <style>
 body{margin:0}
 a{color:#16362B}a:hover{color:#85601D}
+.case-meta{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"num" "name" "sector" "status" "logo";row-gap:12px;align-items:start}.c-num{grid-area:num}.c-name{grid-area:name}.c-sector{grid-area:sector}.c-status{grid-area:status;justify-self:start}.c-logo{grid-area:logo;display:block;height:76px;width:auto;max-width:100%;margin-top:18px;justify-self:start}@media (max-width: 900px){.case-meta{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"num logo" "name logo" "sector sector" "status status";column-gap:16px}.c-logo{margin-top:0;height:60px;align-self:center;justify-self:end}}
 .case-link{transition:background .2s ease,color .2s ease}.case-link:hover{background:#16362B !important;color:#F4F1E8 !important}.case-link:hover .case-link-arrow{background:#E2B866 !important;color:#16362B !important}.case-link:focus-visible{outline:2px solid #B8862F;outline-offset:3px}
 .lang-btn[aria-pressed="true"]{background:#F4F1E8 !important;color:#16362B !important}.lang-btn:focus-visible{outline:2px solid #E2B866;outline-offset:2px}
 @media (max-width: 460px){.nav-contact{display:none !important}}@media (max-width: 680px){.nav-sec{display:none}.lang-btn{padding:0 9px !important}nav[aria-label="Hoofdmenu"]{flex-wrap:nowrap !important}.bd-wm svg{height:240px !important}}
@@ -57,12 +58,12 @@ a{color:#16362B}a:hover{color:#85601D}
 <main>
 <article style="background: #FAF8F2; border-top: 1px solid #DCDFD6">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px); box-sizing: border-box; width: 100%; display: flex; flex-wrap: wrap; gap: 32px 72px; padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); align-items: flex-start">
-<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 14px">
-<span style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: 15px; font-weight: 600; color: #85601D">01</span>
-<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1; font-weight: 600; letter-spacing: -0.035em; color: #16362B">Wildtrails<span style="color: #B8862F">.</span></h2>
-<img src="logos/wildtrails.png" alt="Logo Wildtrails" width="120" height="63" style="display: block; align-self: flex-start; height: 76px; width: auto; max-width: 100%; object-fit: contain; margin: 4px 0 2px">
-<span style="font-size: 15px; color: #4A6358"><span data-en="Outdoor, teambuilding &amp;amp; events · Ardennes">Outdoor, teambuilding &amp; events · Ardennen</span></span>
-<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #16362B"><span style="display: block; width: 8px; height: 8px; background: #16362B"></span><span data-en="Live">Live</span></span>
+<div class="case-meta" style="flex: 1 1 260px">
+<span class="c-num" style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: 15px; font-weight: 600; color: #85601D">01</span>
+<h2 class="c-name" style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1; font-weight: 600; letter-spacing: -0.035em; color: #16362B">Wildtrails<span style="color: #B8862F">.</span></h2>
+<img class="c-logo" src="logos/wildtrails.png" alt="Logo Wildtrails" width="120" height="63">
+<span class="c-sector" style="font-size: 15px; color: #4A6358"><span data-en="Outdoor, teambuilding &amp;amp; events · Ardennes">Outdoor, teambuilding &amp; events · Ardennen</span></span>
+<span class="c-status" style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #16362B"><span style="display: block; width: 8px; height: 8px; background: #16362B"></span><span data-en="Live">Live</span></span>
 </div>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: #16362B; text-wrap: balance"><span data-en="Online booking through a Bookinglayer integration">Online boeken via een Bookinglayer-integratie</span></h3>
@@ -79,12 +80,12 @@ a{color:#16362B}a:hover{color:#85601D}
 </article>
 <article style="background: #F3F1EA; border-top: 1px solid #DCDFD6">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px); box-sizing: border-box; width: 100%; display: flex; flex-wrap: wrap; gap: 32px 72px; padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); align-items: flex-start">
-<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 14px">
-<span style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: 15px; font-weight: 600; color: #85601D">02</span>
-<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1; font-weight: 600; letter-spacing: -0.035em; color: #16362B">Vita Dentalis<span style="color: #B8862F">.</span></h2>
-<img src="logos/vita-dentalis.png" alt="Logo Vita Dentalis" width="72" height="64" style="display: block; align-self: flex-start; height: 72px; width: auto; max-width: 100%; object-fit: contain; margin: 4px 0 2px">
-<span style="font-size: 15px; color: #4A6358"><span data-en="New dental practice · Kortrijk">Nieuwe tandartspraktijk · Kortrijk</span></span>
-<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #16362B"><span style="display: block; width: 8px; height: 8px; background: #16362B"></span><span data-en="Live">Live</span></span>
+<div class="case-meta" style="flex: 1 1 260px">
+<span class="c-num" style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: 15px; font-weight: 600; color: #85601D">02</span>
+<h2 class="c-name" style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1; font-weight: 600; letter-spacing: -0.035em; color: #16362B">Vita Dentalis<span style="color: #B8862F">.</span></h2>
+<img class="c-logo" src="logos/vita-dentalis.png" alt="Logo Vita Dentalis" width="72" height="64">
+<span class="c-sector" style="font-size: 15px; color: #4A6358"><span data-en="New dental practice · Kortrijk">Nieuwe tandartspraktijk · Kortrijk</span></span>
+<span class="c-status" style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #16362B"><span style="display: block; width: 8px; height: 8px; background: #16362B"></span><span data-en="Live">Live</span></span>
 </div>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: #16362B; text-wrap: balance"><span data-en="Digital visibility: website and Google search (SEO)">Digitale zichtbaarheid: website en vindbaarheid in Google</span></h3>
